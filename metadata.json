@@ -1,0 +1,5 @@
+{
+  "name": "Urban Calm",
+  "description": "A holistic platform for youth mental health support and urban noise mitigation.",
+  "requestFramePermissions": ["geolocation", "microphone"]
+}
